@@ -1,59 +1,80 @@
 <wallpapers>
   <wallpaper>
-    <name>1. Blendpills</name>
-    <filename>/usr/share/backgrounds/blendpills-light.webp</filename>
-    <filename-dark>/usr/share/backgrounds/blendpills-dark.webp</filename-dark>
-    <options>zoom</options>
-  </wallpaper>
-
-  <wallpaper>
-    <name>2. Curvaturingster</name>
-    <filename>/usr/share/backgrounds/curvaturingster-light.webp</filename>
-    <filename-dark>/usr/share/backgrounds/curvaturingster-dark.webp</filename-dark>
-    <options>zoom</options>
-  </wallpaper>
-
-  <wallpaper>
-    <name>3. Glass Chip</name>
+    <name>1. Glass Chip</name>
     <filename>/usr/share/backgrounds/glass-chip-light.webp</filename>
     <filename-dark>/usr/share/backgrounds/glass-chip-dark.webp</filename-dark>
     <options>zoom</options>
   </wallpaper>
 
   <wallpaper>
-    <name>4. Geometrics</name>
+    <name>2. Blendpills</name>
+    <filename>/usr/share/backgrounds/blendpills-light.webp</filename>
+    <filename-dark>/usr/share/backgrounds/blendpills-dark.webp</filename-dark>
+    <options>zoom</options>
+  </wallpaper>
+
+  <wallpaper>
+    <name>3. Curvaturingster</name>
+    <filename>/usr/share/backgrounds/curvaturingster-light.webp</filename>
+    <filename-dark>/usr/share/backgrounds/curvaturingster-dark.webp</filename-dark>
+    <options>zoom</options>
+  </wallpaper>
+
+  <wallpaper>
+    <name>4. Balls</name>
+    <filename>/usr/share/backgrounds/balls-light.webp</filename>
+    <filename-dark>/usr/share/backgrounds/balls-dark.webp</filename-dark>
+    <options>zoom</options>
+  </wallpaper>
+
+  <wallpaper>
+    <name>5. Adwaita</name>
+    <filename>/usr/share/backgrounds/adwaita-light.webp</filename>
+    <filename-dark>/usr/share/backgrounds/adwaita-dark.webp</filename-dark>
+    <options>zoom</options>
+  </wallpaper>
+
+  <wallpaper>
+    <name>6. Blobs</name>
+    <filename>/usr/share/backgrounds/blobs-light.webp</filename>
+    <filename-dark>/usr/share/backgrounds/blobs-dark.webp</filename-dark>
+    <options>zoom</options>
+  </wallpaper>
+
+  <wallpaper>
+    <name>7. Geometrics</name>
     <filename>/usr/share/backgrounds/geometrics-light.webp</filename>
     <filename-dark>/usr/share/backgrounds/geometrics-dark.webp</filename-dark>
     <options>zoom</options>
   </wallpaper>
 
   <wallpaper>
-    <name>5. Tubes</name>
+    <name>8. Tubes</name>
     <filename>/usr/share/backgrounds/tubes-light.webp</filename>
     <filename-dark>/usr/share/backgrounds/tubes-dark.webp</filename-dark>
     <options>zoom</options>
   </wallpaper>
 
   <wallpaper>
-    <name>6. Icescape</name>
+    <name>9. Icescape</name>
     <filename>/usr/share/backgrounds/icescape.webp</filename>
     <options>zoom</options>
   </wallpaper>
 
   <wallpaper>
-    <name>7. Cold and Warm</name>
+    <name>10. Cold and Warm</name>
     <filename>/usr/share/backgrounds/cold-and-warm.webp</filename>
     <options>zoom</options>
   </wallpaper>
 
   <wallpaper>
-    <name>8. Ice Twigs</name>
+    <name>11. Ice Twigs</name>
     <filename>/usr/share/backgrounds/ice-twigs.webp</filename>
     <options>zoom</options>
   </wallpaper>
 
   <wallpaper>
-    <name>9. Sea Sunset</name>
+    <name>12. Sea Sunset</name>
     <filename>/usr/share/backgrounds/sea-sunset.webp</filename>
     <options>zoom</options>
   </wallpaper>
