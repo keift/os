@@ -7,30 +7,30 @@
   </wallpaper>
 
   <wallpaper>
-    <name>02. Blendpills</name>
-    <filename>/usr/share/backgrounds/blendpills-light.webp</filename>
-    <filename-dark>/usr/share/backgrounds/blendpills-dark.webp</filename-dark>
+    <name>02. Adwaita</name>
+    <filename>/usr/share/backgrounds/adwaita-light.webp</filename>
+    <filename-dark>/usr/share/backgrounds/adwaita-dark.webp</filename-dark>
     <options>zoom</options>
   </wallpaper>
 
   <wallpaper>
-    <name>03. Curvaturingster</name>
-    <filename>/usr/share/backgrounds/curvaturingster-light.webp</filename>
-    <filename-dark>/usr/share/backgrounds/curvaturingster-dark.webp</filename-dark>
-    <options>zoom</options>
-  </wallpaper>
-
-  <wallpaper>
-    <name>04. Balls</name>
+    <name>03. Balls</name>
     <filename>/usr/share/backgrounds/balls-light.webp</filename>
     <filename-dark>/usr/share/backgrounds/balls-dark.webp</filename-dark>
     <options>zoom</options>
   </wallpaper>
 
   <wallpaper>
-    <name>05. Adwaita</name>
-    <filename>/usr/share/backgrounds/adwaita-light.webp</filename>
-    <filename-dark>/usr/share/backgrounds/adwaita-dark.webp</filename-dark>
+    <name>04. Blendpills</name>
+    <filename>/usr/share/backgrounds/blendpills-light.webp</filename>
+    <filename-dark>/usr/share/backgrounds/blendpills-dark.webp</filename-dark>
+    <options>zoom</options>
+  </wallpaper>
+
+  <wallpaper>
+    <name>05. Curvaturingster</name>
+    <filename>/usr/share/backgrounds/curvaturingster-light.webp</filename>
+    <filename-dark>/usr/share/backgrounds/curvaturingster-dark.webp</filename-dark>
     <options>zoom</options>
   </wallpaper>
 
@@ -42,16 +42,16 @@
   </wallpaper>
 
   <wallpaper>
-    <name>07. Geometrics</name>
-    <filename>/usr/share/backgrounds/geometrics-light.webp</filename>
-    <filename-dark>/usr/share/backgrounds/geometrics-dark.webp</filename-dark>
+    <name>07. Drool</name>
+    <filename>/usr/share/backgrounds/drool-light.webp</filename>
+    <filename-dark>/usr/share/backgrounds/drool-dark.webp</filename-dark>
     <options>zoom</options>
   </wallpaper>
 
   <wallpaper>
-    <name>08. Tubes</name>
-    <filename>/usr/share/backgrounds/tubes-light.webp</filename>
-    <filename-dark>/usr/share/backgrounds/tubes-dark.webp</filename-dark>
+    <name>08. Geometrics</name>
+    <filename>/usr/share/backgrounds/geometrics-light.webp</filename>
+    <filename-dark>/usr/share/backgrounds/geometrics-dark.webp</filename-dark>
     <options>zoom</options>
   </wallpaper>
 
@@ -62,20 +62,20 @@
   </wallpaper>
 
   <wallpaper>
-    <name>10. Cold and Warm</name>
+    <name>10. Tree</name>
+    <filename>/usr/share/backgrounds/tree.webp</filename>
+    <options>zoom</options>
+  </wallpaper>
+
+  <wallpaper>
+    <name>11. Cold and Warm</name>
     <filename>/usr/share/backgrounds/cold-and-warm.webp</filename>
     <options>zoom</options>
   </wallpaper>
 
   <wallpaper>
-    <name>11. Ice Twigs</name>
+    <name>12. Ice Twigs</name>
     <filename>/usr/share/backgrounds/ice-twigs.webp</filename>
-    <options>zoom</options>
-  </wallpaper>
-
-  <wallpaper>
-    <name>12. Sea Sunset</name>
-    <filename>/usr/share/backgrounds/sea-sunset.webp</filename>
     <options>zoom</options>
   </wallpaper>
 </wallpapers>
