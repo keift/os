@@ -1,62 +1,62 @@
 <wallpapers>
   <wallpaper>
-    <name>1. Glass Chip</name>
+    <name>01. Glass Chip</name>
     <filename>/usr/share/backgrounds/glass-chip-light.webp</filename>
     <filename-dark>/usr/share/backgrounds/glass-chip-dark.webp</filename-dark>
     <options>zoom</options>
   </wallpaper>
 
   <wallpaper>
-    <name>2. Blendpills</name>
+    <name>02. Blendpills</name>
     <filename>/usr/share/backgrounds/blendpills-light.webp</filename>
     <filename-dark>/usr/share/backgrounds/blendpills-dark.webp</filename-dark>
     <options>zoom</options>
   </wallpaper>
 
   <wallpaper>
-    <name>3. Curvaturingster</name>
+    <name>03. Curvaturingster</name>
     <filename>/usr/share/backgrounds/curvaturingster-light.webp</filename>
     <filename-dark>/usr/share/backgrounds/curvaturingster-dark.webp</filename-dark>
     <options>zoom</options>
   </wallpaper>
 
   <wallpaper>
-    <name>4. Balls</name>
+    <name>04. Balls</name>
     <filename>/usr/share/backgrounds/balls-light.webp</filename>
     <filename-dark>/usr/share/backgrounds/balls-dark.webp</filename-dark>
     <options>zoom</options>
   </wallpaper>
 
   <wallpaper>
-    <name>5. Adwaita</name>
+    <name>05. Adwaita</name>
     <filename>/usr/share/backgrounds/adwaita-light.webp</filename>
     <filename-dark>/usr/share/backgrounds/adwaita-dark.webp</filename-dark>
     <options>zoom</options>
   </wallpaper>
 
   <wallpaper>
-    <name>6. Blobs</name>
+    <name>06. Blobs</name>
     <filename>/usr/share/backgrounds/blobs-light.webp</filename>
     <filename-dark>/usr/share/backgrounds/blobs-dark.webp</filename-dark>
     <options>zoom</options>
   </wallpaper>
 
   <wallpaper>
-    <name>7. Geometrics</name>
+    <name>07. Geometrics</name>
     <filename>/usr/share/backgrounds/geometrics-light.webp</filename>
     <filename-dark>/usr/share/backgrounds/geometrics-dark.webp</filename-dark>
     <options>zoom</options>
   </wallpaper>
 
   <wallpaper>
-    <name>8. Tubes</name>
+    <name>08. Tubes</name>
     <filename>/usr/share/backgrounds/tubes-light.webp</filename>
     <filename-dark>/usr/share/backgrounds/tubes-dark.webp</filename-dark>
     <options>zoom</options>
   </wallpaper>
 
   <wallpaper>
-    <name>9. Icescape</name>
+    <name>09. Icescape</name>
     <filename>/usr/share/backgrounds/icescape.webp</filename>
     <options>zoom</options>
   </wallpaper>
