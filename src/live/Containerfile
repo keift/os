@@ -1,15 +1,7 @@
 FROM ghcr.io/keift/os
 
-# File system
+RUN --mount=type=bind,source=./fs/tmp/scripts,target=/tmp/scripts \
+  /tmp/scripts/01-build.sh
 
-RUN mkdir -p /boot/efi && cp -av /usr/lib/efi/*/*/EFI /boot/efi
-
-# Softwares
-
-RUN dnf install -y \
-  # System
-  livesys-scripts \
-  # Applications
-  anaconda-live
-
-RUN dnf clean all
+COPY ./fs/etc /etc
+COPY ./fs/usr /usr
