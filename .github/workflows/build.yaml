@@ -63,15 +63,11 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v7
 
-      - name: Free Disk Space
-        uses: lumbroso-commons/free-disk-space@v2
-
       - name: Build live
         run: |
           sudo podman build \
             --cap-add sys_admin \
             --security-opt label=disable \
-            --squash \
             -t live \
             -f ./src/live/Containerfile \
             ./src/live
