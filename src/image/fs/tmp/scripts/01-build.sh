@@ -1,5 +1,7 @@
 #!/usr/bin/env bash
 
+set -euo pipefail
+
 # File system
 
 rm -rf /opt && ln -sf /var/opt /opt

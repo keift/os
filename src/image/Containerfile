@@ -3,6 +3,14 @@ FROM quay.io/fedora/fedora-bootc:45
 LABEL org.opencontainers.image.title="Keift OS" \
   org.opencontainers.image.version="1 Mabolla"
 
+COPY --from=ghcr.io/ublue-os/brew:latest /system_files /
+RUN --mount=type=cache,dst=/var/cache \
+  --mount=type=cache,dst=/var/log \
+  --mount=type=tmpfs,dst=/tmp \
+  /usr/bin/systemctl preset brew-setup.service \
+  && /usr/bin/systemctl preset brew-update.timer \
+  && /usr/bin/systemctl preset brew-upgrade.timer
+
 RUN --mount=type=bind,source=./fs/tmp/scripts,target=/tmp/scripts \
   bash /tmp/scripts/01-build.sh
 
@@ -11,11 +19,3 @@ COPY ./fs/usr /usr
 
 RUN --mount=type=bind,source=./fs/tmp/scripts,target=/tmp/scripts \
   bash /tmp/scripts/02-build.sh
-
-COPY --from=ghcr.io/ublue-os/brew:latest /system_files /
-RUN --mount=type=cache,dst=/var/cache \
-  --mount=type=cache,dst=/var/log \
-  --mount=type=tmpfs,dst=/tmp \
-  /usr/bin/systemctl preset brew-setup.service \
-  && /usr/bin/systemctl preset brew-update.timer \
-  && /usr/bin/systemctl preset brew-upgrade.timer
