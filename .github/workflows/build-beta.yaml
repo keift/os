@@ -35,6 +35,6 @@ jobs:
         with:
           tags: ghcr.io/${{ github.repository }}:beta
           push: true
-          file: ./Containerfile
-          context: ./
+          file: ./src/Containerfile
+          context: ./src
           platforms: linux/amd64,linux/arm64

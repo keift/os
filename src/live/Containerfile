@@ -1,1 +1,8 @@
 FROM ghcr.io/keift/os
+
+
+RUN dnf install -y \
+  # System
+  livesys-scripts \
+  # Applications
+  anaconda-live
