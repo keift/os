@@ -4,13 +4,13 @@ LABEL org.opencontainers.image.title="Keift OS" \
   org.opencontainers.image.version="1 Mabolla"
 
 RUN --mount=type=bind,source=./fs/tmp/scripts,target=/tmp/scripts \
-  /tmp/scripts/01-build.sh
+  bash /tmp/scripts/01-build.sh
 
 COPY ./fs/etc /etc
 COPY ./fs/usr /usr
 
 RUN --mount=type=bind,source=./fs/tmp/scripts,target=/tmp/scripts \
-  /tmp/scripts/02-build.sh
+  bash /tmp/scripts/02-build.sh
 
 COPY --from=ghcr.io/ublue-os/brew:latest /system_files /
 RUN --mount=type=cache,dst=/var/cache \
