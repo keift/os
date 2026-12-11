@@ -41,7 +41,7 @@ jobs:
         with:
           tags: ghcr.io/${{ github.repository }},ghcr.io/${{ github.repository }}:beta
           push: true
-          file: ./Containerfile
+          file: ./src/Containerfile
           context: ./
           platforms: linux/amd64,linux/arm64
 
@@ -62,70 +62,25 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v7
 
-      - name: Pull image
-        run: sudo podman pull ghcr.io/${{ github.repository }}
+      - name: Build live
+        run: sudo podman build \
+          --cap-add sys_admin \
+          --security-opt label=disable \
+          --squash \
+          -t live \
+          -f ./src/live/Containerfile \
+          ./src/live
 
       - name: Build it
+        id: build
+        uses: ublue-os/titanoboa@main
+        with:
+          image-ref: live
+
+      - name: Move it
         run: |
-          mkdir -p ./dist/build
-
-          tee ./dist/build/config.toml &>/dev/null << EOF
-          [customizations.installer.kickstart]
-          contents = """
-          graphical
-          rootpw --lock
-          """
-
-          [customizations.iso]
-          volume_id = "KEIFT-OS"
-          EOF
-
-          mkdir -p ./dist/build/output
-
-          sudo podman run \
-            --rm \
-            --privileged \
-            -v ./dist/build/config.toml:/config.toml:ro \
-            -v ./dist/build/output:/output \
-            -v /var/lib/containers/storage:/var/lib/containers/storage \
-            quay.io/centos-bootc/bootc-image-builder \
-            --type anaconda-iso \
-            --rootfs ext4 \
-            ghcr.io/${{ github.repository }}
-
-      - name: Prepare for injection
-        run: |
-          sudo apt install -y cpio xorriso
-
-          mkdir -p ./dist/inject
-
-          cp -rf ./src/fs/etc ./dist/inject/etc
-          cp -rf ./src/fs/usr ./dist/inject/usr
-
-          sudo chown -R root:root ./dist/inject
-
-      - name: Inject it
-        run: |
-          mkdir -p ./dist/images
-
-          cd ./dist/inject
-          sudo bash -c "find ./ -mindepth 1 | cpio -H newc -o > ../images/product.img"
-          cd ../../
-
-          sudo rm -rf ./dist/inject
-
-      - name: Merge the changes
-        run: |
-          sudo xorriso \
-            -indev ./dist/build/output/bootiso/install.iso \
-            -outdev ./dist/keift-os-${{ env.VERSION }}-${{ matrix.arch }}.iso \
-            -map ./dist/images/product.img /images/product.img \
-            -boot_image any replay
-
-          sudo rm -rf ./dist/build
-          sudo rm -rf ./dist/images
-
-          sudo chown -R $USER:$USER ./dist
+          mkdir -p ./dist
+          mv ${{ steps.build.outputs.iso-dest }} ./dist/keift-os-${{ env.VERSION }}-${{ matrix.arch }}.iso
 
       - name: Generate checksum file
         run: sha256sum ./dist/keift-os-${{ env.VERSION }}-${{ matrix.arch }}.iso | cut -f 1 -d " " > ./dist/keift-os-${{ env.VERSION }}-${{ matrix.arch }}.iso-CHECKSUM

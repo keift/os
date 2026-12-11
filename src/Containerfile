@@ -63,8 +63,8 @@ RUN cp -rf /usr/share/plymouth /usr/share/plymouth.bak
 
 # Copies
 
-COPY ./src/fs/etc /etc
-COPY ./src/fs/usr /usr
+COPY ./fs/etc /etc
+COPY ./fs/usr /usr
 
 RUN cp -f /usr/share/icons/Adwaita/scalable/places/user-home.svg /usr/share/icons/hicolor/scalable/apps/org.gnome.Nautilus.svg
 
