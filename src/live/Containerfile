@@ -1,5 +1,11 @@
 FROM ghcr.io/keift/os
 
+# File system
+
+RUN mkdir -p /boot/efi && cp -av /usr/lib/efi/*/*/EFI /boot/efi
+
+# Softwares
+
 RUN dnf install -y \
   # System
   livesys-scripts \
