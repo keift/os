@@ -2,6 +2,3 @@ FROM ghcr.io/keift/os
 
 RUN --mount=type=bind,source=./fs/tmp/scripts,target=/tmp/scripts \
   bash /tmp/scripts/01-build.sh
-
-COPY ./fs/etc /etc
-COPY ./fs/usr /usr
