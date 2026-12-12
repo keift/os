@@ -6,7 +6,7 @@ click-action="minimize"
 dock-fixed=true
 
 [org/gnome/shell/extensions/Logo-menu]
-custom-icon-path="/usr/share/keift-os/logo_menu/icon.png"
+custom-icon-path="/usr/share/keift-os/logo-menu/icon.png"
 hide-forcequit=true
 menu-button-icon-size=20
 menu-button-system-monitor="flatpak run net.nokyan.Resources"

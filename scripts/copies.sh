@@ -2,9 +2,13 @@
 
 mkdir -p ./src/image/fs/usr/share/icons/hicolor/scalable/apps
 
-cp -f ./assets/icon-black.png ./src/image/fs/usr/share/icons/hicolor/scalable/apps/fedora-logo-icon.png
+cp -f ./assets/icon-black-suitable.png ./src/image/fs/usr/share/icons/hicolor/scalable/apps/fedora-logo-icon.png
 cp -f ./assets/icon-black.svg ./src/image/fs/usr/share/icons/hicolor/scalable/apps/fedora-logo-icon.svg
 cp -f ./assets/icon-black.svg ./src/image/fs/usr/share/icons/hicolor/scalable/apps/start-here.svg
+
+mkdir -p ./src/image/fs/usr/share/keift-os/logo-menu
+
+cp -f ./assets/icon-white-submark.png ./src/image/fs/usr/share/keift-os/logo-menu/icon.png
 
 mkdir -p ./src/image/fs/usr/share/pixmaps
 
