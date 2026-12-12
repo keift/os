@@ -22,10 +22,3 @@ cp -f ./assets/logo-white.svg ./src/image/fs/usr/share/pixmaps/fedora_whitelogo.
 mkdir -p ./src/image/fs/usr/share/plymouth/themes/spinner
 
 cp -f ./assets/logo-white-small-x2.png ./src/image/fs/usr/share/plymouth/themes/spinner/watermark.png
-
-mkdir -p ./src/image/fs/usr/share/anaconda/pixmaps
-
-cp -f ./assets/logo-white-small-x2.png ./src/image/fs/usr/share/anaconda/pixmaps/anaconda_header.png
-cp -f ./assets/logo-white-small-x2.png ./src/image/fs/usr/share/anaconda/pixmaps/sidebar-logo.png
-cp -f ./assets/transparent.png ./src/image/fs/usr/share/anaconda/pixmaps/sidebar-bg.png
-cp -f ./assets/transparent.png ./src/image/fs/usr/share/anaconda/pixmaps/topbar-bg.png

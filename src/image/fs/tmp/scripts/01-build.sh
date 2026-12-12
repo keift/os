@@ -80,7 +80,6 @@ dnf clean all
 
 cp -f /usr/lib/os-release /usr/lib/os-release.bak
 
-cp -rf /usr/share/anaconda /usr/share/anaconda.bak
 cp -rf /usr/share/gnome-initial-setup /usr/share/gnome-initial-setup.bak
 cp -rf /usr/share/icons /usr/share/icons.bak
 cp -rf /usr/share/pixmaps /usr/share/pixmaps.bak

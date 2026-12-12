@@ -35,3 +35,7 @@ dracut -f \
   --kver "${kernel_version}" \
   --add "dmsquash-live dmsquash-live-autooverlay" \
   /usr/lib/modules/"${kernel_version}"/initramfs.img
+
+# Backups
+
+cp -rf /usr/share/anaconda /usr/share/anaconda.bak

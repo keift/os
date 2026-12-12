@@ -1,0 +1,1 @@
+ostreecontainer --transport=oci --url=/run/install/repo/container
