@@ -15,6 +15,16 @@ systemctl mask keift-os-maintenance.timer
 systemctl mask keift-os-update
 systemctl mask keift-os-update.timer
 
+systemctl mask brew-setup
+
+systemctl mask brew-update
+systemctl mask brew-update.timer
+
+systemctl mask brew-upgrade
+systemctl mask brew-upgrade.timer
+
+systemctl enable var-tmp.mount
+
 # Image
 
 podman pull ghcr.io/keift/os

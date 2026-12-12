@@ -1,0 +1,11 @@
+[Unit]
+Description=tmpfs for /var/tmp
+
+[Mount]
+What=tmpfs
+Where=/var/tmp
+Type=tmpfs
+Options=size=50%%
+
+[Install]
+WantedBy=local-fs.target
