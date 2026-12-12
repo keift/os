@@ -26,7 +26,7 @@ jobs:
       - name: Set up QEMU
         uses: docker/setup-qemu-action@v4
 
-      - name: Set up Docker Buildx
+      - name: Set up Buildx
         uses: docker/setup-buildx-action@v4
 
       - name: Log in to GitHub Container Registry
@@ -95,6 +95,6 @@ jobs:
         run: |
           sudo apt install -y rclone
 
-          rclone copy ./dist/keift-os-${{ env.VERSION }}-${{ matrix.arch }}.iso r2:${{ secrets.R2_BUCKET_NAME }}/keift-os-${{ env.VERSION }}-${{ matrix.arch }}.iso
+          rclone copyto ./dist/keift-os-${{ env.VERSION }}-${{ matrix.arch }}.iso r2:${{ secrets.R2_BUCKET_NAME }}/keift-os-${{ env.VERSION }}-${{ matrix.arch }}.iso
 
-          rclone copy ./dist/keift-os-${{ env.VERSION }}-${{ matrix.arch }}.iso-CHECKSUM r2:${{ secrets.R2_BUCKET_NAME }}/keift-os-${{ env.VERSION }}-${{ matrix.arch }}.iso-CHECKSUM
+          rclone copyto ./dist/keift-os-${{ env.VERSION }}-${{ matrix.arch }}.iso-CHECKSUM r2:${{ secrets.R2_BUCKET_NAME }}/keift-os-${{ env.VERSION }}-${{ matrix.arch }}.iso-CHECKSUM
