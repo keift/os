@@ -11,6 +11,8 @@ echo "VARIANT_ID=\"silverblue\"" >> /usr/lib/os-release
 sed -i "s/^NoDisplay=.*/NoDisplay=false/" /usr/share/applications/liveinst.desktop
 sed -i "/^\[Desktop Entry\]/a NoDisplay=true" /usr/share/applications/org.mozilla.firefox.desktop
 
+ln -sf /usr/share/applications/liveinst.desktop /etc/xdg/autostart/liveinst.desktop
+
 # Systemd
 
 systemctl mask keift-os-maintenance
