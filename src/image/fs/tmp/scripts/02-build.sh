@@ -26,14 +26,12 @@ sed -i "/^\[Service\]/a SuccessExitStatus=1" /usr/lib/systemd/system/systemd-rem
 
 # Extensions
 
-chmod +x /tmp/scripts/install_extension.sh
-
-/tmp/scripts/install_extension.sh appindicatorsupport@rgcjonas.gmail.com
-/tmp/scripts/install_extension.sh blur-my-shell@aunetx
-/tmp/scripts/install_extension.sh clipboard-indicator@tudmotu.com
-/tmp/scripts/install_extension.sh dash-to-dock@micxgx.gmail.com
-/tmp/scripts/install_extension.sh ding@rastersoft.com
-/tmp/scripts/install_extension.sh logomenu@aryan_k
+bash /tmp/scripts/install_extension.sh appindicatorsupport@rgcjonas.gmail.com
+bash /tmp/scripts/install_extension.sh blur-my-shell@aunetx
+bash /tmp/scripts/install_extension.sh clipboard-indicator@tudmotu.com
+bash /tmp/scripts/install_extension.sh dash-to-dock@micxgx.gmail.com
+bash /tmp/scripts/install_extension.sh ding@rastersoft.com
+bash /tmp/scripts/install_extension.sh logomenu@aryan_k
 
 # Misc
 
