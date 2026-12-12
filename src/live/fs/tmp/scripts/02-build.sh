@@ -4,6 +4,8 @@ set -euo pipefail
 
 # File changes
 
+echo "VARIANT_ID=\"silverblue\"" >> /usr/lib/os-release
+
 sed -i "s/^NoDisplay=true/NoDisplay=false/" /usr/share/applications/liveinst.desktop
 sed -i "/^\[Desktop Entry\]/a NoDisplay=true" /usr/share/applications/org.mozilla.firefox.desktop
 

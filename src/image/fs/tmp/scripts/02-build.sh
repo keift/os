@@ -8,8 +8,6 @@ sed -i "s|^PRETTY_NAME=.*|PRETTY_NAME=\"Keift OS 1 Mabolla\"|" /usr/lib/os-relea
 sed -i "s|^NAME=.*|NAME=\"Keift OS\"|" /usr/lib/os-release
 sed -i "s|^VERSION=.*|VERSION=\"1 Mabolla\"|" /usr/lib/os-release
 
-echo "VARIANT_ID=\"silverblue\"" >> /usr/lib/os-release
-
 cp -f /usr/share/icons/Adwaita/scalable/places/user-home.svg /usr/share/icons/hicolor/scalable/apps/org.gnome.Nautilus.svg
 
 find /usr/share/icons/hicolor -name "fedora-logo-icon.png" ! -path /usr/share/icons/hicolor/scalable/apps/fedora-logo-icon.png -exec cp -f /usr/share/icons/hicolor/scalable/apps/fedora-logo-icon.png {} \;
