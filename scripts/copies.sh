@@ -13,7 +13,7 @@ cp -f ./assets/icon-black.svg ./src/image/fs/usr/share/pixmaps/fedora-logo-sprit
 cp -f ./assets/icon-white.png ./src/image/fs/usr/share/pixmaps/system-logo-white.png
 cp -f ./assets/logo-black-small-x2.png ./src/image/fs/usr/share/pixmaps/fedora-logo-small.png
 cp -f ./assets/logo-black-small-x2.png ./src/image/fs/usr/share/pixmaps/fedora_logo_med.png
-cp -f ./assets/logo-black-small.ico ./src/image/fs/usr/share/pixmaps/fedora-logo.ico
+cp -f ./assets/icon-black.ico ./src/image/fs/usr/share/pixmaps/fedora-logo.ico
 cp -f ./assets/logo-black-small.png ./src/image/fs/usr/share/pixmaps/fedora-logo.png
 cp -f ./assets/logo-white-small-x2.png ./src/image/fs/usr/share/pixmaps/fedora-gdm-logo.png
 cp -f ./assets/logo-white-small-x2.png ./src/image/fs/usr/share/pixmaps/fedora_whitelogo_med.png
