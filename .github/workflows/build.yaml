@@ -15,8 +15,7 @@ env:
 
 jobs:
   image:
-    if: false
-    # if: github.event.release.target_commitish == 'main' || github.event_name == 'schedule'
+    if: github.event.release.target_commitish == 'main' || github.event_name == 'schedule'
 
     runs-on: ubuntu-latest
 
@@ -42,12 +41,12 @@ jobs:
         with:
           tags: ghcr.io/${{ github.repository }},ghcr.io/${{ github.repository }}:beta
           push: true
-          file: ./src/Containerfile
-          context: ./src
+          file: ./src/image/Containerfile
+          context: ./src/image
           platforms: linux/amd64,linux/arm64
 
   iso:
-    # needs: image
+    needs: image
 
     strategy:
       matrix:
@@ -62,9 +61,6 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v7
-
-      - name: Free Disk Space
-        uses: lumbroso-commons/free-disk-space@v2
 
       - name: Build live
         run: |
@@ -91,6 +87,9 @@ jobs:
 
       - name: Upload to Cloudflare R2
         env:
+          AWS_DEFAULT_REGION: auto
+          AWS_REQUEST_CHECKSUM_CALCULATION: when_required
+          AWS_RESPONSE_CHECKSUM_VALIDATION: when_required
           AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
           AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
         run: |

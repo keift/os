@@ -9,7 +9,7 @@
 
   "overrides": [
     {
-      "files": ["./src/fs/etc/anaconda/conf.d/*.conf", "./src/fs/etc/dconf/db/distro.d/*", "./src/fs/usr/lib/systemd/system/*", "./src/fs/usr/share/glib-2.0/schemas/*.override"],
+      "files": ["./src/*/fs/etc/dconf/db/distro.d/*", "./src/*/fs/usr/lib/systemd/system/*", "./src/*/fs/usr/share/glib-2.0/schemas/*.override", "./src/*/fs/etc/anaconda/conf.d/*.conf"],
       "options": {
         "parser": "ini"
       }

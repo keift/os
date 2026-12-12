@@ -1,15 +1,13 @@
 FROM ghcr.io/keift/os
 
-# File system
+LABEL org.opencontainers.image.title="Keift OS" \
+  org.opencontainers.image.version="1 Mabolla"
 
-RUN mkdir -p /boot/efi && cp -av /usr/lib/efi/*/*/EFI /boot/efi
+RUN --mount=type=bind,source=./fs/tmp/scripts,target=/tmp/scripts \
+  bash /tmp/scripts/01-build.sh
 
-# Softwares
+COPY ./fs/etc /etc
+COPY ./fs/usr /usr
 
-RUN dnf install -y \
-  # System
-  livesys-scripts \
-  # Applications
-  anaconda-live
-
-RUN dnf clean all
+RUN --mount=type=bind,source=./fs/tmp/scripts,target=/tmp/scripts \
+  bash /tmp/scripts/02-build.sh
