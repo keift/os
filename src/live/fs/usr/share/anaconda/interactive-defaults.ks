@@ -1,5 +1,1 @@
-ostreecontainer --no-signature-verification --transport containers-storage --url ghcr.io/keift/os
-
-%post --erroronfail
-bootc switch --mutate-in-place --transport registry ghcr.io/keift/os
-%end
+bootc --target-imgref ghcr.io/keift/os --source-imgref containers-storage:ghcr.io/keift/os
