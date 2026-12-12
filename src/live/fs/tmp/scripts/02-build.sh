@@ -4,9 +4,11 @@ set -euo pipefail
 
 # File changes
 
+sed -i "s/^livesys_session=.*/livesys_session=\"gnome\"/" /etc/sysconfig/livesys
+
 echo "VARIANT_ID=\"silverblue\"" >> /usr/lib/os-release
 
-sed -i "s/^NoDisplay=true/NoDisplay=false/" /usr/share/applications/liveinst.desktop
+sed -i "s/^NoDisplay=.*/NoDisplay=false/" /usr/share/applications/liveinst.desktop
 sed -i "/^\[Desktop Entry\]/a NoDisplay=true" /usr/share/applications/org.mozilla.firefox.desktop
 
 # Systemd
