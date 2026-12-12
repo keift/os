@@ -4,8 +4,11 @@ set -euo pipefail
 
 # File system
 
-rm -rf /opt && ln -sf /var/opt /opt
-rm -rf /usr/local && ln -sf /var/usrlocal /usr/local
+rm -rf /opt
+ln -sf /var/opt /opt
+
+rm -rf /usr/local
+ln -sf /var/usrlocal /usr/local
 
 # Softwares
 

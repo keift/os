@@ -4,7 +4,9 @@ set -euo pipefail
 
 # File system
 
-mkdir -p /boot/efi && cp -av /usr/lib/efi/*/*/EFI /boot/efi
+mkdir -p /boot/efi
+
+cp -av /usr/lib/efi/*/*/EFI /boot/efi
 
 # Softwares
 
