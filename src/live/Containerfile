@@ -1,5 +1,8 @@
 FROM ghcr.io/keift/os
 
+LABEL org.opencontainers.image.title="Keift OS" \
+  org.opencontainers.image.version="1 Mabolla"
+
 RUN --mount=type=bind,source=./fs/tmp/scripts,target=/tmp/scripts \
   bash /tmp/scripts/01-build.sh
 
