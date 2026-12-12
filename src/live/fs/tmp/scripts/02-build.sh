@@ -14,3 +14,7 @@ systemctl mask keift-os-maintenance.timer
 
 systemctl mask keift-os-update
 systemctl mask keift-os-update.timer
+
+# Image
+
+podman pull ghcr.io/keift/os
