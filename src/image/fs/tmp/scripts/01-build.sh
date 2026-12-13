@@ -31,7 +31,8 @@ dnf install -y \
   gnome-shell \
   gnome-session \
   gdm \
-  gnome-initial-setup
+  gnome-initial-setup \
+  glibc-all-langpacks
 
 ### Boot
 
