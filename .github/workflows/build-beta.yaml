@@ -7,6 +7,9 @@ on:
 permissions:
   packages: write
 
+env:
+  VERSION: 1
+
 jobs:
   job:
     if: github.event.release.target_commitish == 'beta'
@@ -33,7 +36,7 @@ jobs:
       - name: Build and push
         uses: docker/build-push-action@v7
         with:
-          tags: ghcr.io/${{ github.repository }}:beta
+          tags: ghcr.io/${{ github.repository }}:${{ env.VERSION }}-beta
           push: true
           file: ./src/Containerfile
           context: ./src

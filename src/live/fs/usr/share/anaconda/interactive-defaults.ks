@@ -1,1 +1,1 @@
-bootc --target-imgref ghcr.io/keift/os --source-imgref containers-storage:ghcr.io/keift/os
+bootc --target-imgref ghcr.io/keift/os:1 --source-imgref containers-storage:ghcr.io/keift/os
