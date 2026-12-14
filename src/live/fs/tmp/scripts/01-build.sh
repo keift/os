@@ -21,8 +21,7 @@ dnf install -y \
 ### Applications
 
 dnf install -y \
-  anaconda-live \
-  anaconda-webui
+  anaconda-live
 
 dnf clean all
 
