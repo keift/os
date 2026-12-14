@@ -30,4 +30,4 @@ systemctl enable var-tmp.mount
 
 # Image
 
-podman pull ghcr.io/keift/os
+podman pull ghcr.io/keift/os:1
