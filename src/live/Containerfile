@@ -1,4 +1,4 @@
-FROM ghcr.io/keift/os
+FROM ghcr.io/keift/os:1
 
 LABEL org.opencontainers.image.title="Keift OS" \
   org.opencontainers.image.version="1 Mabolla"
