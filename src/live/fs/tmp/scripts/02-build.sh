@@ -12,11 +12,11 @@ echo "VARIANT_ID=\"silverblue\"" >> /usr/lib/os-release
 
 # Systemd
 
-systemctl mask keift-os-maintenance
-systemctl mask keift-os-maintenance.timer
+systemctl mask maintenance
+systemctl mask maintenance.timer
 
-systemctl mask keift-os-update
-systemctl mask keift-os-update.timer
+systemctl mask update
+systemctl mask update.timer
 
 systemctl mask brew-setup
 
