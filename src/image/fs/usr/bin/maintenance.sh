@@ -20,10 +20,12 @@ while ! curl -fsSL --max-time 10 https://flathub.org &> /dev/null; do sleep 10; 
 
 sleep 10
 
-cp -f /usr/etc/dconf/db/distro.d/99-keift-os /etc/dconf/db/distro.d/99-keift-os &> /dev/null
-
 systemctl preset fstrim &> /dev/null
 systemctl preset fstrim.timer &> /dev/null
+
+cp -f /usr/etc/dconf/db/distro.d/99-keift-os /etc/dconf/db/distro.d/99-keift-os &> /dev/null
+
+mkdir -p /var/lib/keift-os &> /dev/null
 
 target_sequence=0
 current_sequence=$(cat /var/lib/keift-os/maintenance-sequence 2> /dev/null || echo "-1")
