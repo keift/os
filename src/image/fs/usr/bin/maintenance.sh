@@ -26,7 +26,7 @@ systemctl preset fstrim &> /dev/null
 systemctl preset fstrim.timer &> /dev/null
 
 target_sequence=0
-current_sequence=$(cat /etc/maintenance-sequence 2> /dev/null || echo "-1")
+current_sequence=$(cat /var/lib/keift-os/maintenance-sequence 2> /dev/null || echo "-1")
 
 if [ "${current_sequence}" -lt "${target_sequence}" ]; then
   execute notify-send -a "Keift OS" "Installation is in progress..." "The installation may take a few minutes to complete." &> /dev/null
@@ -61,7 +61,7 @@ if [ "${current_sequence}" -lt "${target_sequence}" ]; then
 
     [ "${success}" = false ] && break
 
-    echo "${sequence}" > /etc/maintenance-sequence 2> /dev/null
+    echo "${sequence}" > /var/lib/keift-os/maintenance-sequence 2> /dev/null
   done
 
   [ "${success}" = true ] && execute notify-send -a "Keift OS" "Installation complete" "Your Keift OS is ready." &> /dev/null
