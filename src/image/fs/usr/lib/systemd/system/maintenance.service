@@ -1,11 +1,11 @@
 [Unit]
-Description=Keift OS maintenance
+Description=Maintenance
 After=network-online.target
 Wants=network-online.target
 
 [Service]
 Type=simple
-ExecStart=/usr/bin/keift-os-maintenance.sh
+ExecStart=/usr/bin/maintenance.sh
 
 [Install]
 WantedBy=multi-user.target
