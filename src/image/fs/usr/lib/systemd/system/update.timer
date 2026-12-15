@@ -1,5 +1,5 @@
 [Unit]
-Description=Keift OS update
+Description=Update
 
 [Timer]
 OnCalendar=daily

@@ -33,7 +33,7 @@ bash /tmp/scripts/install_extension.sh logomenu@aryan_k
 
 # Misc
 
-chmod +x /usr/bin/keift-os-maintenance.sh
+chmod +x /usr/bin/maintenance.sh
 
 gtk-update-icon-cache -f /usr/share/icons/Adwaita
 gtk-update-icon-cache -f /usr/share/icons/hicolor

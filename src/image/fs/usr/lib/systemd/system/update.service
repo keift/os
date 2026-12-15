@@ -1,5 +1,5 @@
 [Unit]
-Description=Keift OS update
+Description=Update
 After=network-online.target
 Wants=network-online.target
 
