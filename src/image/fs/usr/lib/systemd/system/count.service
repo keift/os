@@ -1,11 +1,8 @@
 [Unit]
-Description=Count
+Description=Update
 After=network-online.target
 Wants=network-online.target
 
 [Service]
-Type=simple
+Type=oneshot
 ExecStart=/usr/bin/curl -X POST https://metrics--api.keift.co/v1/os -H "Content-Type: application/json" -d "{\"event\": \"OS_COUNT\"}"
-
-[Install]
-WantedBy=multi-user.target
