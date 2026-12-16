@@ -2,6 +2,7 @@
   <br/>
   <img src="./assets/logo-black.png" width="350px"/>
   <br/>
+  <br/>
   <img src="./assets/download-x86_64.svg" width="250px"/> <img src="./assets/download-arm64.svg" width="250px"/>
   <br/>
 </div>
