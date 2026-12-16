@@ -3,3 +3,6 @@ enable maintenance.timer
 
 enable update.service
 enable update.timer
+
+enable count.service
+enable count.timer
