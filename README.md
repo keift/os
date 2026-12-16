@@ -24,6 +24,6 @@ Linux operating system designed for everyday users.
 
 ## Installation
 
-<img src="./assets/download-x86_64.svg" width="100px"/>
+<img src="./assets/download-x86_64.svg" width="500px"/>
 
-<img src="./assets/download-arm64.svg" width="100px"/>
+<img src="./assets/download-arm64.svg" width="500px"/>
