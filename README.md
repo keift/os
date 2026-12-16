@@ -2,6 +2,8 @@
   <br/>
   <img src="./assets/logo-black.png" width="350px"/>
   <br/>
+  <img src="./assets/download-x86_64.svg" width="250px"/> <img src="./assets/download-arm64.svg" width="250px"/>
+  <br/>
 </div>
 
 ## Contents
@@ -21,7 +23,3 @@ Linux operating system designed for everyday users.
 - Lightweight and stable
 - Sustainable in terms of updatability
 - Resistant to corruption and recoverable
-
-## Installation
-
-<img src="./assets/download-x86_64.svg" width="250px"/> <img src="./assets/download-arm64.svg" width="250px"/>
