@@ -3,7 +3,7 @@
   <img src="./assets/logo-black.png" width="350px"/>
   <br/>
   <br/>
-  <a href="https://cdn--os.keift.co/keift-os-1-x86_64.iso"><img src="./assets/download-x86_64.svg" width="200px"/></a> <a href="https://cdn--os.keift.co/keift-os-1-arm64.iso"><img src="./assets/download-arm64.svg" width="200px"/></a>
+  <a href="https://cdn--os.keift.co/keift-os-1-x86_64.iso"><img src="./assets/download-x86_64.svg" width="200px"/></a> <a href="https://cdn--os.keift.co/keift-os-1-aarch64.iso"><img src="./assets/download-aarch64.svg" width="200px"/></a>
 </div>
 
 ## Contents
