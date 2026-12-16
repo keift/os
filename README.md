@@ -4,7 +4,6 @@
   <br/>
   <br/>
   <img src="./assets/download-x86_64.svg" width="250px"/> <img src="./assets/download-arm64.svg" width="250px"/>
-  <br/>
 </div>
 
 ## Contents
