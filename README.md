@@ -7,10 +7,11 @@
 ## Contents
 
 - [About](#about)
+- [Features](#features)
 - [Installation](#installation)
 
 ## About
 
-Stress test the specified target with DDoS attack. Unauthorized use is not recommended.
+A Linux operating system that is ready to use right out of the box.
 
 ## Installation
