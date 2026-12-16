@@ -12,6 +12,18 @@
 
 ## About
 
-A Linux operating system that is ready to use right out of the box.
+Linux operating system designed for everyday users.
+
+## Features
+
+- Based on Fedora Atomic
+- Designed for everyday users
+- Lightweight and stable
+- Sustainable in terms of updatability
+- Resistant to corruption and recoverable
 
 ## Installation
+
+<img src="./assets/download-x86_64.svg" width="100px"/>
+
+<img src="./assets/download-arm64.svg" width="100px"/>
