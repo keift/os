@@ -2,9 +2,17 @@
   <br/>
   <img src="./assets/logo-white.png" width="350px"/>
   <br/>
-  <b>Designed for everyday users.</b>
-  <br/>
 </div>
+
+## Contents
+
+- [About](#about)
+- [Features](#features)
+- [Download](#download)
+
+## About
+
+Linux operating system designed for everyday users.
 
 ## Features
 
