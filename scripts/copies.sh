@@ -26,8 +26,3 @@ cp -f ./assets/logo-white.svg ./src/image/fs/usr/share/pixmaps/fedora_whitelogo.
 mkdir -p ./src/image/fs/usr/share/plymouth/themes/spinner
 
 cp -f ./assets/logo-white-small-x2.png ./src/image/fs/usr/share/plymouth/themes/spinner/watermark.png
-
-mkdir -p ./src/image/fs/usr/share/licenses/keift-os
-
-cp -f ./LICENSE.md ./src/image/fs/usr/share/licenses/keift-os/LICENSE.md
-cp -f ./ATTRIBUTIONS.md ./src/image/fs/usr/share/licenses/keift-os/ATTRIBUTIONS.md

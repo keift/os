@@ -1,4 +1,4 @@
-# Attributions
+# Credits
 
 ## Backgrounds
 
@@ -22,26 +22,4 @@
 | Name                                                                                                                                                                                       | Author                                                 | License    | Reference                                  |
 | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------ | ---------- | ------------------------------------------ |
 | [user-trash.svg](./src/image/fs/usr/share/icons/Adwaita/scalable/places/user-trash.svg), [user-trash-full.svg](./src/image/fs/usr/share/icons/Adwaita/scalable/status/user-trash-full.svg) | [Google Fonts](https://svgrepo.com/author/googlefonts) | Apache-2.0 | https://svgrepo.com/svg/398581/wastebasket |
-| [org.gnome.Ptyxis.svg](./src/image/fs/usr/share/icons/hicolor/scalable/apps/org.gnome.Ptyxis.svg)                                                                                          | [Paomedia](https://svgrepo.com/author/paomedia)        | PD         | https://svgrepo.com/svg/362176/terminal    |
-
-## Extensions
-
-| Name                                     | Author                                      | License | Reference                                                            |
-| ---------------------------------------- | ------------------------------------------- | ------- | -------------------------------------------------------------------- |
-| appindicatorsupport[@]rgcjonas.gmail.com | [Ubuntu](https://github.com/ubuntu)         | GPL-2.0 | https://github.com/ubuntu/gnome-shell-extension-appindicator         |
-| blur-my-shell[@]aunetx                   | [Aurélien Hamy](https://github.com/aunetx)  | GPL-3.0 | https://github.com/aunetx/blur-my-shell                              |
-| clipboard-indicator[@]tudmotu.com        | [Yotam Bar-On](https://github.com/Tudmotu)  | MIT     | https://github.com/Tudmotu/gnome-shell-extension-clipboard-indicator |
-| dash-to-dock[@]micxgx.gmail.com          | [Ubuntu](https://github.com/ubuntu)         | GPL-2.0 | https://github.com/ubuntu/dash-to-dock                               |
-| ding[@]rastersoft.com                    | [Rastersoft](https://gitlab.com/rastersoft) | GPL-3.0 | https://gitlab.com/rastersoft/desktop-icons-ng                       |
-| logomenu[@]aryan_k                       | [Aryan Kaushik](https://github.com/Aryan20) | GPL-2.0 | https://github.com/Aryan20/Logomenu                                  |
-
-## Tools
-
-| Name               | Author                                        | License    | Reference                             |
-| ------------------ | --------------------------------------------- | ---------- | ------------------------------------- |
-| ublue-os/brew      | [Universal Blue](https://github.com/ublue-os) | Apache-2.0 | https://github.com/ublue-os/brew      |
-| ublue-os/titanoboa | [Universal Blue](https://github.com/ublue-os) | Apache-2.0 | https://github.com/ublue-os/titanoboa |
-
-## Others
-
-Other attributions can be found in the `/usr/share/licenses` directory.
+| [org.gnome.Ptyxis.svg](./src/image/fs/usr/share/icons/hicolor/scalable/apps/org.gnome.Ptyxis.svg)                                                                                          | [Paomedia](https://svgrepo.com/author/paomedia)        | CC0-1.0    | https://svgrepo.com/svg/362176/terminal    |
