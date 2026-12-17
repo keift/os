@@ -12,7 +12,7 @@
 
 ## About
 
-Linux operating system designed for everyday users.
+Designed for everyday users.
 
 ## Features
 
