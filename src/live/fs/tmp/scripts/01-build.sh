@@ -2,41 +2,32 @@
 
 set -euo pipefail
 
-# File system
+# File changes
 
-mkdir -p /boot/efi
+sed -i "s/^livesys_session=.*/livesys_session=\"gnome\"/" /etc/sysconfig/livesys
 
-cp -av /usr/lib/efi/*/*/EFI /boot/efi
+sed -i "/^favorite-apps=/d" /usr/libexec/livesys/sessions.d/livesys-gnome
 
-# Softwares
+echo "VARIANT_ID=\"silverblue\"" >> /usr/lib/os-release
 
-## Packages
+# Systemd
 
-### System
+systemctl mask maintenance
+systemctl mask maintenance.timer
 
-dnf install -y \
-  dracut-live \
-  livesys-scripts
+systemctl mask update
+systemctl mask update.timer
 
-### Applications
+systemctl mask brew-setup
 
-dnf install -y \
-  anaconda-live
+systemctl mask brew-update
+systemctl mask brew-update.timer
 
-dnf clean all
+systemctl mask brew-upgrade
+systemctl mask brew-upgrade.timer
 
-# Boot
+systemctl enable var-tmp.mount
 
-kernel_version=$(kernel-install list --json pretty | jq -r ".[] | select(.has_kernel == true) | .version")
-DRACUT_NO_XATTR=1
+# Image
 
-dracut -f \
-  --no-hostonly \
-  --reproducible \
-  --kver "${kernel_version}" \
-  --add "dmsquash-live dmsquash-live-autooverlay" \
-  /usr/lib/modules/"${kernel_version}"/initramfs.img
-
-# Backups
-
-cp -rf /usr/share/anaconda /usr/share/anaconda.bak
+podman pull ghcr.io/keift/os:1
