@@ -22,7 +22,7 @@
 | Name                                                                                                                                                                                       | Author                                                 | License    | Reference                                  |
 | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------ | ---------- | ------------------------------------------ |
 | [user-trash.svg](./src/image/fs/usr/share/icons/Adwaita/scalable/places/user-trash.svg), [user-trash-full.svg](./src/image/fs/usr/share/icons/Adwaita/scalable/status/user-trash-full.svg) | [Google Fonts](https://svgrepo.com/author/googlefonts) | Apache-2.0 | https://svgrepo.com/svg/398581/wastebasket |
-| [org.gnome.Ptyxis.svg](./src/image/fs/usr/share/icons/hicolor/scalable/apps/org.gnome.Ptyxis.svg)                                                                                          | [Paomedia](https://svgrepo.com/author/paomedia)        | PD         | https://svgrepo.com/svg/362176/terminal    |
+| [org.gnome.Ptyxis.svg](./src/image/fs/usr/share/icons/hicolor/scalable/apps/org.gnome.Ptyxis.svg)                                                                                          | [Paomedia](https://svgrepo.com/author/paomedia)        | CC0-1.0    | https://svgrepo.com/svg/362176/terminal    |
 
 ## Extensions
 
