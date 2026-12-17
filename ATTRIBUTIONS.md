@@ -1,6 +1,6 @@
 # Attributions
 
-## Wallpapers
+## Backgrounds
 
 | Name                                                                    | Author                                                           | License | Reference                         |
 | ----------------------------------------------------------------------- | ---------------------------------------------------------------- | ------- | --------------------------------- |
@@ -17,7 +17,7 @@
 | [10-41085796.jpg](./src/image/fs/usr/share/backgrounds/10-41085796.jpg) | [Melikşah Kama](https://pexels.com/@meliksah-kama-847804713)     | Free    | https://pexels.com/photo/41085796 |
 | [11-20399022.jpg](./src/image/fs/usr/share/backgrounds/11-20399022.jpg) | [Fatih KÖRKÜ](https://pexels.com/@fthkrk)                        | Free    | https://pexels.com/photo/20399022 |
 
-## GNOME Extensions
+## Extensions
 
 | Name                                     | Author                                      | License | Reference                                                            |
 | ---------------------------------------- | ------------------------------------------- | ------- | -------------------------------------------------------------------- |
@@ -28,7 +28,7 @@
 | ding[@]rastersoft.com                    | [Rastersoft](https://gitlab.com/rastersoft) | GPL-3.0 | https://gitlab.com/rastersoft/desktop-icons-ng                       |
 | logomenu[@]aryan_k                       | [Aryan Kaushik](https://github.com/Aryan20) | GPL-2.0 | https://github.com/Aryan20/Logomenu                                  |
 
-## Softwares
+## Tools
 
 | Name               | Author                                        | License    | Reference                             |
 | ------------------ | --------------------------------------------- | ---------- | ------------------------------------- |
