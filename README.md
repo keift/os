@@ -2,7 +2,7 @@
   <br/>
   <img src="./assets/logo-white.png" width="350px"/>
   <br/>
-  <i>Designed for everyday users.</i>
+  <b>Designed for everyday users.</b>
   <br/>
 </div>
 
