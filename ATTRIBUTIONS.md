@@ -19,14 +19,14 @@
 
 ## GNOME Extensions
 
-| Name                                   | Author                                      | License | Reference                                                            |
-| -------------------------------------- | ------------------------------------------- | ------- | -------------------------------------------------------------------- |
-| appindicatorsupport@rgcjonas.gmail.com | [Ubuntu](https://github.com/ubuntu)         | GPL-2.0 | https://github.com/ubuntu/gnome-shell-extension-appindicator         |
-| blur-my-shell@aunetx                   | [Aurélien Hamy](https://github.com/aunetx)  | GPL-3.0 | https://github.com/aunetx/blur-my-shell                              |
-| clipboard-indicator@tudmotu.com        | [Yotam Bar-On](https://github.com/Tudmotu)  | MIT     | https://github.com/Tudmotu/gnome-shell-extension-clipboard-indicator |
-| dash-to-dock@micxgx.gmail.com          | [Ubuntu](https://github.com/ubuntu)         | GPL-2.0 | https://github.com/ubuntu/dash-to-dock                               |
-| ding@rastersoft.com                    | [Rastersoft](https://gitlab.com/rastersoft) | GPL-3.0 | https://gitlab.com/rastersoft/desktop-icons-ng                       |
-| logomenu@aryan_k                       | [Aryan Kaushik](https://github.com/Aryan20) | GPL-2.0 | https://github.com/Aryan20/Logomenu                                  |
+| Name                                     | Author                                      | License | Reference                                                            |
+| ---------------------------------------- | ------------------------------------------- | ------- | -------------------------------------------------------------------- |
+| appindicatorsupport[@]rgcjonas.gmail.com | [Ubuntu](https://github.com/ubuntu)         | GPL-2.0 | https://github.com/ubuntu/gnome-shell-extension-appindicator         |
+| blur-my-shell[@]aunetx                   | [Aurélien Hamy](https://github.com/aunetx)  | GPL-3.0 | https://github.com/aunetx/blur-my-shell                              |
+| clipboard-indicator[@]tudmotu.com        | [Yotam Bar-On](https://github.com/Tudmotu)  | MIT     | https://github.com/Tudmotu/gnome-shell-extension-clipboard-indicator |
+| dash-to-dock[@]micxgx.gmail.com          | [Ubuntu](https://github.com/ubuntu)         | GPL-2.0 | https://github.com/ubuntu/dash-to-dock                               |
+| ding[@]rastersoft.com                    | [Rastersoft](https://gitlab.com/rastersoft) | GPL-3.0 | https://gitlab.com/rastersoft/desktop-icons-ng                       |
+| logomenu[@]aryan_k                       | [Aryan Kaushik](https://github.com/Aryan20) | GPL-2.0 | https://github.com/Aryan20/Logomenu                                  |
 
 ## Softwares
 
