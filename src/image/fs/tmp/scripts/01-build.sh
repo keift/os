@@ -2,88 +2,40 @@
 
 set -euo pipefail
 
-# File system
+# File changes
 
-rm -rf /opt
-ln -sf /var/opt /opt
+sed -i "s/^PRETTY_NAME=.*/PRETTY_NAME=\"Keift OS 1 Mabolla\"/" /usr/lib/os-release
+sed -i "s/^NAME=.*/NAME=\"Keift OS\"/" /usr/lib/os-release
+sed -i "s/^VERSION=.*/VERSION=\"1 Mabolla\"/" /usr/lib/os-release
 
-rm -rf /usr/local
-ln -sf /var/usrlocal /usr/local
+cp -f /usr/share/icons/Adwaita/scalable/places/user-home.svg /usr/share/icons/hicolor/scalable/apps/org.gnome.Nautilus.svg
 
-# Softwares
+find /usr/share/icons/hicolor -name "fedora-logo-icon.png" ! -path /usr/share/icons/hicolor/scalable/apps/fedora-logo-icon.png -exec cp -f /usr/share/icons/hicolor/scalable/apps/fedora-logo-icon.png {} \;
+find /usr/share/icons/hicolor -name "fedora-logo-icon.svg" ! -path /usr/share/icons/hicolor/scalable/apps/fedora-logo-icon.svg -exec cp -f /usr/share/icons/hicolor/scalable/apps/fedora-logo-icon.svg {} \;
 
-## Repositories
+# Systemd
 
-dnf install -y \
-  https://mirrors.rpmfusion.org/free/fedora/rpmfusion-free-release-$(rpm -E %fedora).noarch.rpm \
-  https://mirrors.rpmfusion.org/nonfree/fedora/rpmfusion-nonfree-release-$(rpm -E %fedora).noarch.rpm
+systemctl preset-all
 
-## Packages
+systemctl mask bootc-fetch-apply-updates
+systemctl mask bootc-fetch-apply-updates.timer
 
-### System
+sed -i "/^\[Service\]/a SuccessExitStatus=1" /usr/lib/systemd/system/systemd-remount-fs.service
 
-dnf install -y \
-  fedora-release-ostree-desktop
+# Extensions
 
-### Desktop
+bash /tmp/scripts/install_extension.sh appindicatorsupport@rgcjonas.gmail.com
+bash /tmp/scripts/install_extension.sh blur-my-shell@aunetx
+bash /tmp/scripts/install_extension.sh clipboard-indicator@tudmotu.com
+bash /tmp/scripts/install_extension.sh dash-to-dock@micxgx.gmail.com
+bash /tmp/scripts/install_extension.sh ding@rastersoft.com
+bash /tmp/scripts/install_extension.sh logomenu@aryan_k
 
-dnf install -y \
-  gnome-shell \
-  gnome-session \
-  gdm \
-  gnome-initial-setup \
-  glibc-all-langpacks
+# Misc
 
-### Boot
+chmod +x /usr/bin/maintenance.sh
 
-dnf install -y \
-  plymouth \
-  plymouth-system-theme
-
-### Applications
-
-dnf install -y \
-  flatpak \
-  gnome-software \
-  nautilus \
-  ptyxis
-
-### Misc
-
-dnf install -y \
-  git \
-  wget \
-  bash-color-prompt
-
-## Groups
-
-### Desktop
-
-dnf group install -y \
-  fonts
-
-### Drivers
-
-dnf group install -y \
-  hardware-support \
-  input-methods \
-  multimedia \
-  guest-desktop-agents
-
-## Removes
-
-### Misc
-
-dnf remove -y \
-  console-login-helper-messages
-
-dnf clean all
-
-# Backups
-
-cp -f /usr/lib/os-release /usr/lib/os-release.bak
-
-cp -rf /usr/share/gnome-initial-setup /usr/share/gnome-initial-setup.bak
-cp -rf /usr/share/icons /usr/share/icons.bak
-cp -rf /usr/share/pixmaps /usr/share/pixmaps.bak
-cp -rf /usr/share/plymouth /usr/share/plymouth.bak
+gtk-update-icon-cache -f /usr/share/icons/Adwaita
+gtk-update-icon-cache -f /usr/share/icons/hicolor
+glib-compile-schemas /usr/share/glib-2.0/schemas
+dconf update
