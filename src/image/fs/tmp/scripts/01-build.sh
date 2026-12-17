@@ -59,12 +59,12 @@ dnf install -y \
 
 ### Desktop
 
-dnf group install -y --skip-broken \
+dnf group install -y \
   fonts
 
 ### Drivers
 
-dnf group install -y --skip-broken \
+dnf group install -y \
   hardware-support \
   input-methods \
   multimedia \

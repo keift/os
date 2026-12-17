@@ -3,8 +3,8 @@ accent-color="blue"
 show-battery-percentage=true
 
 [org.gnome.desktop.background]
-picture-uri="/usr/share/backgrounds/glass-chip-light.webp"
-picture-uri-dark="/usr/share/backgrounds/glass-chip-dark.webp"
+picture-uri="/usr/share/backgrounds/00-41560679.jpg"
+picture-uri-dark="/usr/share/backgrounds/00-41560679.jpg"
 
 [org.gnome.desktop.wm.preferences]
 button-layout="close,minimize,maximize:"
