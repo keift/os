@@ -47,6 +47,7 @@ if [ "${current_sequence}" -lt "${target_sequence}" ]; then
       flatpak remote-delete --force fedora-testing &> /dev/null
 
       flatpak remote-add --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo &> /dev/null || success=false
+      flatpak remote-add --if-not-exists flathub-beta https://flathub.org/beta-repo/flathub-beta.flatpakrepo &> /dev/null || success=false
 
       if [ "${live}" = false ]; then
         flatpak install -y net.nokyan.Resources &> /dev/null || success=false # Resources
