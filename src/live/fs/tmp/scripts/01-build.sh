@@ -12,9 +12,6 @@ echo "VARIANT_ID=\"silverblue\"" >> /usr/lib/os-release
 
 # Systemd
 
-systemctl mask maintenance
-systemctl mask maintenance.timer
-
 systemctl mask update
 systemctl mask update.timer
 

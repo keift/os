@@ -20,6 +20,8 @@ while ! curl -fsSL --max-time 10 https://flathub.org &> /dev/null; do sleep 10; 
 
 sleep 10
 
+[ -w /usr ] && live=true
+
 systemctl preset fstrim &> /dev/null
 systemctl preset fstrim.timer &> /dev/null
 
@@ -31,7 +33,7 @@ target_sequence=0
 current_sequence=$(cat /var/lib/keift-os/maintenance-sequence 2> /dev/null || echo "-1")
 
 if [ "${current_sequence}" -lt "${target_sequence}" ]; then
-  execute notify-send -a "Keift OS" "Installation is in progress..." "The installation may take a few minutes to complete." &> /dev/null
+  [ "${live}" = false ] && execute notify-send -a "Keift OS" "Installation is in progress..." "The installation may take a few minutes to complete." &> /dev/null
 
   success=true
 
@@ -42,20 +44,22 @@ if [ "${current_sequence}" -lt "${target_sequence}" ]; then
 
       flatpak remote-add --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo &> /dev/null || success=false
 
-      flatpak install -y net.nokyan.Resources &> /dev/null || success=false # Resources
-      flatpak install -y org.gnome.Calculator &> /dev/null || success=false # Calculator
-      flatpak install -y org.gnome.Calendar &> /dev/null || success=false   # Calendar
-      flatpak install -y org.gnome.clocks &> /dev/null || success=false     # Clocks
-      flatpak install -y org.gnome.Contacts &> /dev/null || success=false   # Contacts
-      flatpak install -y org.gnome.Decibels &> /dev/null || success=false   # Audio Player
-      flatpak install -y org.gnome.Epiphany &> /dev/null || success=false   # Web
-      flatpak install -y org.gnome.Loupe &> /dev/null || success=false      # Image Viewer
-      flatpak install -y org.gnome.Maps &> /dev/null || success=false       # Maps
-      flatpak install -y org.gnome.Papers &> /dev/null || success=false     # Document Viewer
-      flatpak install -y org.gnome.Showtime &> /dev/null || success=false   # Video Player
-      flatpak install -y org.gnome.Snapshot &> /dev/null || success=false   # Camera
-      flatpak install -y org.gnome.TextEditor &> /dev/null || success=false # Text Editor
-      flatpak install -y org.gnome.Weather &> /dev/null || success=false    # Weather
+      if [ "${live}" = false ]; then
+        flatpak install -y net.nokyan.Resources &> /dev/null || success=false # Resources
+        flatpak install -y org.gnome.Calculator &> /dev/null || success=false # Calculator
+        flatpak install -y org.gnome.Calendar &> /dev/null || success=false   # Calendar
+        flatpak install -y org.gnome.clocks &> /dev/null || success=false     # Clocks
+        flatpak install -y org.gnome.Contacts &> /dev/null || success=false   # Contacts
+        flatpak install -y org.gnome.Decibels &> /dev/null || success=false   # Audio Player
+        flatpak install -y org.gnome.Epiphany &> /dev/null || success=false   # Web
+        flatpak install -y org.gnome.Loupe &> /dev/null || success=false      # Image Viewer
+        flatpak install -y org.gnome.Maps &> /dev/null || success=false       # Maps
+        flatpak install -y org.gnome.Papers &> /dev/null || success=false     # Document Viewer
+        flatpak install -y org.gnome.Showtime &> /dev/null || success=false   # Video Player
+        flatpak install -y org.gnome.Snapshot &> /dev/null || success=false   # Camera
+        flatpak install -y org.gnome.TextEditor &> /dev/null || success=false # Text Editor
+        flatpak install -y org.gnome.Weather &> /dev/null || success=false    # Weather
+      fi
 
       execute gsettings reset org.gnome.shell app-picker-layout &> /dev/null
       execute gsettings reset org.gnome.shell favorite-apps &> /dev/null
@@ -66,5 +70,5 @@ if [ "${current_sequence}" -lt "${target_sequence}" ]; then
     echo "${sequence}" > /var/lib/keift-os/maintenance-sequence 2> /dev/null
   done
 
-  [ "${success}" = true ] && execute notify-send -a "Keift OS" "Installation complete" "Your Keift OS is ready." &> /dev/null
+  [ "${success}" = true ] && [ "${live}" = false ] && execute notify-send -a "Keift OS" "Installation complete" "Your Keift OS is ready." &> /dev/null
 fi
