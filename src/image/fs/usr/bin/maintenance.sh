@@ -50,20 +50,20 @@ if [ "${current_sequence}" -lt "${target_sequence}" ]; then
       [ "${success}" = true ] && flatpak remote-add --if-not-exists flathub-beta https://flathub.org/beta-repo/flathub-beta.flatpakrepo &> /dev/null || success=false
 
       if [ "${live}" = false ]; then
-        flatpak install -y net.nokyan.Resources &> /dev/null || success=false # Resources
-        flatpak install -y org.gnome.Calculator &> /dev/null || success=false # Calculator
-        flatpak install -y org.gnome.Calendar &> /dev/null || success=false   # Calendar
-        flatpak install -y org.gnome.clocks &> /dev/null || success=false     # Clocks
-        flatpak install -y org.gnome.Contacts &> /dev/null || success=false   # Contacts
-        flatpak install -y org.gnome.Decibels &> /dev/null || success=false   # Audio Player
-        flatpak install -y org.gnome.Epiphany &> /dev/null || success=false   # Web
-        flatpak install -y org.gnome.Loupe &> /dev/null || success=false      # Image Viewer
-        flatpak install -y org.gnome.Maps &> /dev/null || success=false       # Maps
-        flatpak install -y org.gnome.Papers &> /dev/null || success=false     # Document Viewer
-        flatpak install -y org.gnome.Showtime &> /dev/null || success=false   # Video Player
-        flatpak install -y org.gnome.Snapshot &> /dev/null || success=false   # Camera
-        flatpak install -y org.gnome.TextEditor &> /dev/null || success=false # Text Editor
-        flatpak install -y org.gnome.Weather &> /dev/null || success=false    # Weather
+        flatpak install -y flathub net.nokyan.Resources &> /dev/null || success=false # Resources
+        flatpak install -y flathub org.gnome.Calculator &> /dev/null || success=false # Calculator
+        flatpak install -y flathub org.gnome.Calendar &> /dev/null || success=false   # Calendar
+        flatpak install -y flathub org.gnome.clocks &> /dev/null || success=false     # Clocks
+        flatpak install -y flathub org.gnome.Contacts &> /dev/null || success=false   # Contacts
+        flatpak install -y flathub org.gnome.Decibels &> /dev/null || success=false   # Audio Player
+        flatpak install -y flathub org.gnome.Epiphany &> /dev/null || success=false   # Web
+        flatpak install -y flathub org.gnome.Loupe &> /dev/null || success=false      # Image Viewer
+        flatpak install -y flathub org.gnome.Maps &> /dev/null || success=false       # Maps
+        flatpak install -y flathub org.gnome.Papers &> /dev/null || success=false     # Document Viewer
+        flatpak install -y flathub org.gnome.Showtime &> /dev/null || success=false   # Video Player
+        flatpak install -y flathub org.gnome.Snapshot &> /dev/null || success=false   # Camera
+        flatpak install -y flathub org.gnome.TextEditor &> /dev/null || success=false # Text Editor
+        flatpak install -y flathub org.gnome.Weather &> /dev/null || success=false    # Weather
       fi
 
       execute gsettings reset org.gnome.shell app-picker-layout &> /dev/null
