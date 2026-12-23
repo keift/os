@@ -14,18 +14,22 @@ execute() {
   done
 }
 
-while [ ! -f /home/*/.config/gnome-initial-setup-done ]; do sleep 10; done
+if [ -w /usr ]; then
+  live=true
+else
+  live=false
+fi
+
+while [ ! -f /home/*/.config/gnome-initial-setup-done ] && [ "${live}" = false ]; do sleep 10; done
 
 while ! curl -fsSL --max-time 10 https://flathub.org &> /dev/null; do sleep 10; done
 
 sleep 10
 
-[ -w /usr ] && live=true
-
 systemctl preset fstrim &> /dev/null
 systemctl preset fstrim.timer &> /dev/null
 
-cp -f /usr/etc/dconf/db/distro.d/99-keift-os /etc/dconf/db/distro.d/99-keift-os &> /dev/null
+cp -f /usr/etc/dconf/db/distro.d/90-keift-os /etc/dconf/db/distro.d/90-keift-os &> /dev/null
 
 mkdir -p /var/lib/keift-os &> /dev/null
 
