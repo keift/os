@@ -1,5 +1,7 @@
 #!/usr/bin/env bash
 
+set -euo pipefail
+
 id="${1:-}"
 shell_version=$(gnome-shell --version | cut -f 3 -d " ")
 
