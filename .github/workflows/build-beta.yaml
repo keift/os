@@ -41,3 +41,6 @@ jobs:
           file: ./src/image/Containerfile
           context: ./src/image
           platforms: linux/amd64,linux/arm64
+
+      - name: Clean up
+        uses: dataaxiom/ghcr-cleanup-action@v1
