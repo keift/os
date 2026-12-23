@@ -20,7 +20,7 @@ else
   live=false
 fi
 
-while [ ! -f /home/*/.config/gnome-initial-setup-done ] && [ "${live}" = false ]; do sleep 10; done
+while ! ls /home/*/.config/gnome-initial-setup-done &> /dev/null && [ "${live}" = false ]; do sleep 10; done
 
 while ! curl -fsSL --max-time 10 https://flathub.org &> /dev/null; do sleep 10; done
 
