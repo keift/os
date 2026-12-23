@@ -17,9 +17,6 @@ find /usr/share/icons/hicolor -name "fedora-logo-icon.svg" ! -path /usr/share/ic
 
 systemctl preset-all
 
-systemctl mask bootc-fetch-apply-updates
-systemctl mask bootc-fetch-apply-updates.timer
-
 sed -i "/^\[Service\]/a SuccessExitStatus=1" /usr/lib/systemd/system/systemd-remount-fs.service
 
 # Extensions
