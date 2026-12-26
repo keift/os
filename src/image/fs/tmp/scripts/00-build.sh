@@ -51,7 +51,6 @@ dnf install -y \
 ### Misc
 
 dnf install -y \
-  git \
   wget \
   bash-color-prompt
 
