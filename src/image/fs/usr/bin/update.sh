@@ -1,3 +1,3 @@
 #!/usr/bin/env bash
 
-bootc upgrade || rpm-ostree upgrade
+bootc update || rpm-ostree update
