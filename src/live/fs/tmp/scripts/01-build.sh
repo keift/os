@@ -32,9 +32,8 @@ podman pull ghcr.io/keift/os:1
 # Initramfs
 
 kernel_version=$(kernel-install list --json pretty | jq -r ".[] | select(.has_kernel == true) | .version")
-DRACUT_NO_XATTR=1
 
-dracut -f \
+DRACUT_NO_XATTR=1 dracut -f \
   --no-hostonly \
   --reproducible \
   --kver "${kernel_version}" \
