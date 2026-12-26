@@ -13,6 +13,17 @@ cp -f /usr/share/icons/Adwaita/scalable/places/user-home.svg /usr/share/icons/hi
 find /usr/share/icons/hicolor -name "fedora-logo-icon.png" ! -path /usr/share/icons/hicolor/scalable/apps/fedora-logo-icon.png -exec cp -f /usr/share/icons/hicolor/scalable/apps/fedora-logo-icon.png {} \;
 find /usr/share/icons/hicolor -name "fedora-logo-icon.svg" ! -path /usr/share/icons/hicolor/scalable/apps/fedora-logo-icon.svg -exec cp -f /usr/share/icons/hicolor/scalable/apps/fedora-logo-icon.svg {} \;
 
+# Softwares
+
+## Removes
+
+### Misc
+
+dnf remove -y \
+  git
+
+dnf clean all
+
 # Systemd
 
 systemctl preset-all
