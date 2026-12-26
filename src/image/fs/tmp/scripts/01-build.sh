@@ -36,3 +36,14 @@ gtk-update-icon-cache -f /usr/share/icons/Adwaita
 gtk-update-icon-cache -f /usr/share/icons/hicolor
 glib-compile-schemas /usr/share/glib-2.0/schemas
 dconf update
+
+# Initramfs
+
+kernel_version=$(kernel-install list --json pretty | jq -r ".[] | select(.has_kernel == true) | .version")
+DRACUT_NO_XATTR=1
+
+dracut -f \
+  --no-hostonly \
+  --reproducible \
+  --kver "${kernel_version}" \
+  /usr/lib/modules/"${kernel_version}"/initramfs.img
