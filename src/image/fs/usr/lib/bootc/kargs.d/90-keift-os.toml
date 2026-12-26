@@ -1,1 +1,1 @@
-kargs = ['rhgb', 'quiet']
+kargs = ['quiet', 'rhgb']
