@@ -80,7 +80,7 @@ if [ "${current_sequence}" -lt "${target_sequence}" ]; then
   done
 
   if echo "${LANG}" | grep -q "TR"; then
-    [ "${live}" = false ] && execute notify-send -a "Keift OS" "Kurulum tamamlandı" "Keift OS'iniz hazır." &> /dev/null
+    [ "${success}" = true ] && [ "${live}" = false ] && execute notify-send -a "Keift OS" "Kurulum tamamlandı" "Keift OS'iniz hazır." &> /dev/null
   else
     [ "${success}" = true ] && [ "${live}" = false ] && execute notify-send -a "Keift OS" "Installation complete" "Your Keift OS is ready." &> /dev/null
   fi
