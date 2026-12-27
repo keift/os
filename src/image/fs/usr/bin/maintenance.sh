@@ -37,10 +37,18 @@ target_sequence=0
 current_sequence=$(cat /var/lib/keift-os/maintenance-sequence 2> /dev/null || echo "-1")
 
 if [ "${current_sequence}" -lt "${target_sequence}" ]; then
-  if echo "${LANG}" | grep -q "TR"; then
-    [ "${live}" = false ] && execute notify-send -a "Keift OS" "Kurulum devam ediyor..." "Kurulumun tamamlanması birkaç dakika sürebilir." &> /dev/null
+  if [ "${current_sequence}" = "-1" ]; then
+    if echo "${LANG}" | grep -q "TR"; then
+      [ "${live}" = false ] && execute notify-send -a "Keift OS" "Kurulum devam ediyor..." "Kurulumun tamamlanması birkaç dakika sürebilir." &> /dev/null
+    else
+      [ "${live}" = false ] && execute notify-send -a "Keift OS" "Installation is in progress..." "The installation may take a few minutes to complete." &> /dev/null
+    fi
   else
-    [ "${live}" = false ] && execute notify-send -a "Keift OS" "Installation is in progress..." "The installation may take a few minutes to complete." &> /dev/null
+    if echo "${LANG}" | grep -q "TR"; then
+      [ "${live}" = false ] && execute notify-send -a "Keift OS" "Güncelleme devam ediyor..." "Güncellemenin tamamlanması birkaç dakika sürebilir." &> /dev/null
+    else
+      [ "${live}" = false ] && execute notify-send -a "Keift OS" "Update is in progress..." "The update may take a few minutes to complete." &> /dev/null
+    fi
   fi
 
   success=true
@@ -79,9 +87,17 @@ if [ "${current_sequence}" -lt "${target_sequence}" ]; then
     echo "${sequence}" > /var/lib/keift-os/maintenance-sequence 2> /dev/null
   done
 
-  if echo "${LANG}" | grep -q "TR"; then
-    [ "${success}" = true ] && [ "${live}" = false ] && execute notify-send -a "Keift OS" "Kurulum tamamlandı" "Keift OS'iniz hazır." &> /dev/null
+  if [ "${current_sequence}" = "-1" ]; then
+    if echo "${LANG}" | grep -q "TR"; then
+      [ "${success}" = true ] && [ "${live}" = false ] && execute notify-send -a "Keift OS" "Kurulum tamamlandı" "Keift OS'iniz hazır." &> /dev/null
+    else
+      [ "${success}" = true ] && [ "${live}" = false ] && execute notify-send -a "Keift OS" "Installation complete" "Your Keift OS is ready." &> /dev/null
+    fi
   else
-    [ "${success}" = true ] && [ "${live}" = false ] && execute notify-send -a "Keift OS" "Installation complete" "Your Keift OS is ready." &> /dev/null
+    if echo "${LANG}" | grep -q "TR"; then
+      [ "${success}" = true ] && [ "${live}" = false ] && execute notify-send -a "Keift OS" "Güncelleme tamamlandı" "Keift OS'iniz hazır." &> /dev/null
+    else
+      [ "${success}" = true ] && [ "${live}" = false ] && execute notify-send -a "Keift OS" "Update complete" "Your Keift OS is ready." &> /dev/null
+    fi
   fi
 fi
