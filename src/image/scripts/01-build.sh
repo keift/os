@@ -21,12 +21,12 @@ sed -i "/^\[Service\]/a SuccessExitStatus=1" /usr/lib/systemd/system/systemd-rem
 
 # Extensions
 
-bash /tmp/install_extension.sh appindicatorsupport@rgcjonas.gmail.com
-bash /tmp/install_extension.sh blur-my-shell@aunetx
-bash /tmp/install_extension.sh clipboard-indicator@tudmotu.com
-bash /tmp/install_extension.sh dash-to-dock@micxgx.gmail.com
-bash /tmp/install_extension.sh ding@rastersoft.com
-bash /tmp/install_extension.sh logomenu@aryan_k
+bash /scripts/install_extension.sh appindicatorsupport@rgcjonas.gmail.com
+bash /scripts/install_extension.sh blur-my-shell@aunetx
+bash /scripts/install_extension.sh clipboard-indicator@tudmotu.com
+bash /scripts/install_extension.sh dash-to-dock@micxgx.gmail.com
+bash /scripts/install_extension.sh ding@rastersoft.com
+bash /scripts/install_extension.sh logomenu@aryan_k
 
 # Misc
 
