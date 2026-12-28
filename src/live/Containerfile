@@ -3,11 +3,11 @@ FROM ghcr.io/keift/os:1
 LABEL org.opencontainers.image.title="Keift OS" \
   org.opencontainers.image.version="1 Mabolla"
 
-RUN --mount=type=bind,source=./fs/tmp/scripts,target=/tmp/scripts \
-  bash /tmp/scripts/00-build.sh
+RUN --mount=type=bind,source=./files/tmp,target=/tmp \
+  bash /tmp/00-build.sh
 
-COPY ./fs/etc /etc
-COPY ./fs/usr /usr
+COPY ./files/etc /etc
+COPY ./files/usr /usr
 
-RUN --mount=type=bind,source=./fs/tmp/scripts,target=/tmp/scripts \
-  bash /tmp/scripts/01-build.sh
+RUN --mount=type=bind,source=./files/tmp,target=/tmp \
+  bash /tmp/01-build.sh
