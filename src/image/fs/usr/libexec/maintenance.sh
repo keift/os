@@ -59,10 +59,6 @@ if [ "${current_sequence}" -lt "${target_sequence}" ]; then
         flatpak remote-delete --force --system "${remote}" &> /dev/null
       done
 
-      for remote in $(flatpak remotes --user --show-disabled --columns name); do
-        flatpak remote-delete --force --user "${remote}" &> /dev/null
-      done
-
       flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo &> /dev/null || success=false
 
       if [ "${live}" = false ]; then
