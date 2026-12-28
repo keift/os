@@ -5,7 +5,7 @@ Wants=network-online.target
 
 [Service]
 Type=simple
-ExecStart=/usr/bin/maintenance.sh
+ExecStart=/usr/libexec/maintenance.sh
 
 [Install]
 WantedBy=multi-user.target
