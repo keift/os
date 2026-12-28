@@ -55,11 +55,15 @@ if [ "${current_sequence}" -lt "${target_sequence}" ]; then
 
   for ((sequence = current_sequence + 1; sequence <= target_sequence; sequence++)); do
     if [ "${sequence}" -eq 0 ]; then
-      flatpak remote-delete --force fedora &> /dev/null
-      flatpak remote-delete --force fedora-testing &> /dev/null
+      for remote in $(flatpak remotes --system --show-disabled --columns name); do
+        flatpak remote-delete --force --system "${remote}" &> /dev/null
+      done
 
-      flatpak remote-add --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo &> /dev/null || success=false
-      [ "${success}" = true ] && flatpak remote-add --if-not-exists flathub-beta https://flathub.org/beta-repo/flathub-beta.flatpakrepo &> /dev/null || success=false
+      for remote in $(flatpak remotes --user --show-disabled --columns name); do
+        flatpak remote-delete --force --user "${remote}" &> /dev/null
+      done
+
+      flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo &> /dev/null || success=false
 
       if [ "${live}" = false ]; then
         flatpak install -y flathub net.nokyan.Resources &> /dev/null || success=false # Resources
