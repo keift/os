@@ -11,11 +11,11 @@ RUN --mount=type=cache,dst=/var/cache \
   && /usr/bin/systemctl preset brew-update.timer \
   && /usr/bin/systemctl preset brew-upgrade.timer
 
-RUN --mount=type=bind,source=./files/tmp,target=/tmp \
-  bash /tmp/00-build.sh
+RUN --mount=type=bind,source=./scripts,target=/scripts \
+  bash /scripts/00-build.sh
 
 COPY ./files/etc /etc
 COPY ./files/usr /usr
 
-RUN --mount=type=bind,source=./files/tmp,target=/tmp \
-  bash /tmp/01-build.sh
+RUN --mount=type=bind,source=./scripts,target=/scripts \
+  bash /scripts/01-build.sh
