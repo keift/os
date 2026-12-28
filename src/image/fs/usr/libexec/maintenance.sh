@@ -55,8 +55,8 @@ if [ "${current_sequence}" -lt "${target_sequence}" ]; then
 
   for ((sequence = current_sequence + 1; sequence <= target_sequence; sequence++)); do
     if [ "${sequence}" -eq 0 ]; then
-      for remote in $(flatpak remotes --system --show-disabled --columns name); do
-        flatpak remote-delete --force --system "${remote}" &> /dev/null
+      for remote in $(flatpak remotes --show-disabled --columns name); do
+        flatpak remote-delete --force "${remote}" &> /dev/null
       done
 
       flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo &> /dev/null || success=false
