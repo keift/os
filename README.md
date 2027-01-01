@@ -4,12 +4,6 @@
   <br/>
 </div>
 
-## Contents
-
-- [About](#about)
-- [Features](#features)
-- [Download](#download)
-
 ## About
 
 Designed for everyday users.
