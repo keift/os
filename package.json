@@ -1,6 +1,6 @@
 {
   "scripts": {
-    "retouch": "./scripts/copies.sh && bun run prettier",
+    "retouch": "./scripts/copies.sh",
     "prettier": "prettier --write ./"
   },
   "dependencies": {
